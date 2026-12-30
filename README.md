@@ -40,6 +40,8 @@ Scale your models, not the boilerplate.**
 
 ---
 
+When adapting a [Lightning example](pl_examples), keep one fixed batch and compare the loss before the first optimizer update. Check that the training and validation steps log distinct metrics. [Implementation](pytorch_lightning) · [Tests](tests) · [Environment](environment.yml) · [Documentation](docs)
+
 ## PyTorch Lightning is just organized PyTorch
 Lightning disentangles PyTorch code to decouple the science from the engineering.
 ![PT to PL](docs/source/_static/images/general/pl_quick_start_full_compressed.gif)
